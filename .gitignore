@@ -2,4 +2,5 @@
 /__pycache__
 /java
 
-.env
+config.bat
+node_modules
